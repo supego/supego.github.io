@@ -2,6 +2,25 @@
   "version": 1,
   "posts": [
     {
+      "id": "cbb0f950-8a5b-4cb3-910b-71cf0b43f70d",
+      "title": "Getting Ready for First Tests",
+      "body": "I've been working hard to get the game ready for Steam review and its first round of testing. Once that's done, I'm looking forward to sharing more videos. What would you like to see next? Add the game to your Steam and Epic Games wishlists to follow along.",
+      "tags": [
+        "#GameDev",
+        "#Gaming",
+        "#SteamWishlist",
+        "#EpicGamesWishlist"
+      ],
+      "mentions": [],
+      "publishedAt": "2026-12-08T22:36:37.821Z",
+      "images": [
+        {
+          "src": "/deslot/news/media/cbb0f950-8a5b-4cb3-910b-71cf0b43f70d/1.png",
+          "alt": "Getting Ready for First Tests"
+        }
+      ]
+    },
+    {
       "id": "94e8dbdc-8abf-4b5e-93ae-e06be41283bd",
       "title": "DESLOT update: Steam Deck and animations",
       "body": "It’s been a while! We’ve been busy working on Steam Deck optimizations and more immersive animations for DESLOT. Which little detail makes a racing game feel more alive to you? Wishlist DESLOT on Steam and Epic to follow along.",
