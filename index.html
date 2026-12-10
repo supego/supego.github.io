@@ -1,25 +1,23 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Superego Software LTD | Video Game Development</title>
-  <meta name="description" content="Superego Software LTD: Specialist video game development studio. Full game porting across platforms, Unreal Engine, Godot, custom engines, any engine, any time. 15+ years of experience." />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0d0d0d" />
-  <link rel="canonical" href="https://www.superegosoft.com/" />
-  <link rel="icon" href="images/superego-logo.svg" type="image/svg+xml" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="en_GB" />
-  <meta property="og:site_name" content="Superego Software LTD" />
-  <meta property="og:title" content="Superego Software LTD | Video Game Development" />
-  <meta property="og:description" content="UK-based specialist in video game development, full-game porting, Unreal Engine, Unity, Godot, and custom engines." />
-  <meta property="og:url" content="https://www.superegosoft.com/" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Superego Software LTD | Video Game Development" />
-  <meta name="twitter:description" content="UK-based specialist in video game development, full-game porting, Unreal Engine, Unity, Godot, and custom engines." />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Console Porting, Performance &amp; Co-Development | Superego Software</title>
+  <meta name="description" content="Superego Software is a UK-based game engineering studio offering console porting with studio-owned dev kits, performance optimisation and co-development.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#101219">
+  <link rel="canonical" href="https://www.superegosoft.com/">
+  <link rel="icon" href="images/superego-logo.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Superego Software LTD">
+  <meta property="og:title" content="Console Porting, Performance &amp; Co-Development | Superego Software">
+  <meta property="og:description" content="Game engineering support for studios and publishers. Console porting with studio-owned dev kits, performance optimisation and co-development.">
+  <meta property="og:url" content="https://www.superegosoft.com/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Console Porting, Performance &amp; Co-Development | Superego Software">
+  <meta name="twitter:description" content="Game engineering support for studios and publishers. Console porting with studio-owned dev kits, performance optimisation and co-development.">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -28,431 +26,232 @@
       "url": "https://www.superegosoft.com/",
       "logo": "https://www.superegosoft.com/images/superego-logo.svg",
       "email": "contact@superegosoft.com",
-      "description": "UK-based specialist in video game development, full-game porting, Unreal Engine, Unity, Godot, and custom engines."
+      "description": "UK-based game engineering studio offering console porting, performance optimisation and co-development."
     }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=20261027-x-footer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/homepage.css">
 </head>
 <body>
-
-  <!-- ─── Navigation ──────────────────────────────────────────────────── -->
-  <header id="site-header">
-    <nav class="nav-container">
-      <a href="#hero" class="nav-logo">
-        <img src="images/superego-logo.svg" alt="Superego Software LTD" class="nav-logo-img" />
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#hero">
+        <img src="images/superego-logo.svg" alt="Superego Software home" width="780" height="160">
       </a>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links">
-        <li><a href="#hero" class="nav-brand">Superego Software LTD</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#tools">Tools</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Selected work</a>
+        <a href="#deslot">DESLOT</a>
+        <a class="mobile-contact" href="#contact">Contact</a>
+      </nav>
+      <a class="button button--outline header-contact" href="#contact">Discuss a project</a>
+    </div>
   </header>
 
-  <main>
-
-    <!-- ─── Hero ───────────────────────────────────────────────────────── -->
-    <section id="hero">
-      <canvas id="hero-canvas" aria-hidden="true"></canvas>
-      <div class="hero-inner">
-        <img src="images/superego-logo.svg" alt="Superego Software LTD" class="hero-logo" />
-        <h1 class="hero-headline">
-          Crafting the tech<br />behind great games.
-        </h1>
-        <p class="hero-sub">
-          UK-based consultant offering professional game development and full-game porting services. <br />
-          Covering everything from C++ to scripting, from custom engines to industry-standard technologies such as Unreal Engine, Unity, and Godot. <br />
-          Creating innovative new projects and helping bring yours from beta to release, on time. <br />
-        </p>
-        <a href="#about" class="btn-primary">Learn more</a>
-      </div>
-    </section>
-
-    <!-- ─── About ───────────────────────────────────────────────────────── -->
-    <section id="about">
-      <div class="section-inner">
-        <div class="section-label reveal">About</div>
-        <h2 class="section-title reveal">15+ years, here to stay.</h2>
-
-        <section class="current-work reveal" aria-labelledby="current-work-title">
-          <div class="current-work-heading">
-            <div>
-              <div class="current-work-eyebrow">In development</div>
-              <h3 id="current-work-title">Currently working on:</h3>
-            </div>
-            <span class="current-work-count">Project 01</span>
+  <main id="main">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy" id="about">
+          <p class="eyebrow">UK-based game engineering studio</p>
+          <h1 id="hero-title">Console porting, <span class="hero-service">performance &amp;</span> <span class="hero-service">co-development<span class="hero-period">.</span></span></h1>
+          <p class="hero-description">We help studios and publishers bring games to new platforms, solve performance problems and deliver features alongside their teams.</p>
+          <div class="actions">
+            <a class="button button--primary" href="#contact">Discuss a project</a>
+            <a class="button button--ghost" href="#portfolio">View selected work</a>
           </div>
-
-          <a class="current-project-card" href="deslot/" aria-label="View the Deslot project">
-            <div class="current-project-visual">
-              <img
-                src="images/projects/deslot/title-square.png?v=81ae2937"
-                alt="Deslot — Small scale. Serious racing."
-                width="1204"
-                height="1024"
-              />
-            </div>
-            <div class="current-project-copy">
-              <span class="current-project-status"><span aria-hidden="true"></span> Active development</span>
-              <h4>DESLOT</h4>
-              <p>
-                A miniature simcade racer built around momentum, precision, and customization.
-              </p>
-              <span class="current-project-link">Explore the project <span aria-hidden="true">↗</span></span>
-            </div>
-          </a>
-        </section>
-
-        <div class="about-grid reveal">
-          <div class="about-text">
-            <p>
-              Superego Software LTD is a one-person specialist studio with over a decade of
-              professional experience in the video game industry. I focus on the technical
-              side of game development: the code, systems, and tooling that keeps games
-              running at their best across any platform.
-            </p>
-            <p>
-              From entire game porting (my passion :) ) to gameplay features and custom made developer tools,
-              I partner with studios of all sizes to deliver clean, maintainable, high-performance code.
-            </p>
-            <p>
-              I’ve worked on games on most of the modern platforms PC, PS4, PS5, Xbox One, XSX, XSS, WinGDK, Switch, Switch 2, and more.
-            </p>
-          </div>
-          <div class="about-services">
-            <div class="service-item">
-              <span class="service-icon">⬡</span>
-              <div>
-                <h3>Platform Porting</h3>
-                <p>Full Game Porting, hardware-specific optimisation, and certification pipelines.</p>
-              </div>
-            </div>
-            <div class="service-item">
-              <span class="service-icon">⬡</span>
-              <div>
-                <h3>Gameplay Systems</h3>
-                <p>Feature development in C++ and Blueprints within Unreal Engine and custom engines.</p>
-              </div>
-            </div>
-            <div class="service-item">
-              <span class="service-icon">⬡</span>
-              <div>
-                <h3>Tools &amp; Automation</h3>
-                <p>Editor tooling, pipeline automation, and reusable plugin development for Unreal Engine.</p>
-              </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="substrate">
+            <div class="board-layer board-layer--bottom"></div>
+            <div class="board-layer board-layer--middle"></div>
+            <div class="board-layer board-layer--top">
+              <span class="chip"></span>
+              <span class="trace trace--one"></span>
+              <span class="trace trace--two"></span>
+              <span class="trace trace--three"></span>
+              <span class="trace trace--four"></span>
             </div>
           </div>
         </div>
       </div>
+      <div class="hero-facts">
+        <div class="wrap facts-inner">
+          <p><strong>15+ years</strong> in game development</p>
+          <p><strong>Unreal Engine, Unity, Godot</strong> and custom engines</p>
+        </div>
+      </div>
     </section>
 
-    <!-- ─── Portfolio ───────────────────────────────────────────────────── -->
-    <section id="portfolio">
-      <div class="section-inner">
-        <div class="section-label reveal">Portfolio</div>
-        <h2 class="section-title reveal">Some of the projects I worked on</h2>
-        <p class="section-intro reveal">
-          A selection of projects I have contributed to professionally. Roles include porting,
-          game/engine programming, adding new features such as VR, etc...
-          Contact me if you want to know more!
-        </p>
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">Engineering support for your next milestone</h2>
+          <p>We take on defined work packages or work within your development team, from the first technical assessment through to release.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service">
+            <span class="service-mark service-mark--port" aria-hidden="true"></span>
+            <h3>Console porting</h3>
+            <p>We bring existing games to new console platforms using studio-owned development kits for implementation and testing on target hardware.</p>
+            <ul>
+              <li>Port feasibility and technical assessment</li>
+              <li>Platform integration and build support</li>
+              <li>Certification preparation</li>
+            </ul>
+          </article>
+          <article class="service">
+            <span class="service-mark service-mark--performance" aria-hidden="true"></span>
+            <h3>Performance optimisation</h3>
+            <p>We profile builds on target hardware, identify what is holding them back and verify improvements against agreed performance budgets.</p>
+            <ul>
+              <li>CPU, GPU and frame-time profiling</li>
+              <li>Memory, streaming and load times</li>
+              <li>Rendering and runtime optimisation</li>
+            </ul>
+          </article>
+          <article class="service">
+            <span class="service-mark service-mark--codev" aria-hidden="true"></span>
+            <h3>Co-development</h3>
+            <p>We work alongside your team to deliver gameplay and engine features, support production tooling and resolve technical issues.</p>
+            <ul>
+              <li>Gameplay and engine programming</li>
+              <li>Editor tools and pipeline automation</li>
+              <li>Integration and release support</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <div class="games-grid">
-          <!-- NOTE: Game cover images currently use external Steam CDN URLs (cdn.akamai.steamstatic.com).
-               To avoid broken links in the future, download each image and store it locally:
-               1. Create an /images/ directory in the repo root.
-               2. Save each cover art as images/<game-name>.jpg (e.g. images/solar-ash.jpg).
-               3. Update each <img src="..."> to point to the local path, e.g. src="images/solar-ash.jpg".
-          -->
-
-          <article class="game-card">
-            <div class="game-cover-wrap">
-              <img
-                src="https://cdn.akamai.steamstatic.com/steam/apps/1332010/header.jpg"
-                alt="Stray cover art"
-                class="game-cover"
-                loading="lazy"
-              />
-            </div>
-            <div class="game-info">
+    <section class="section work" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="portfolio-title">Selected work</h2>
+          <p>Our team’s credits include console ports, game development and VR integration.</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/1332010/header.jpg" alt="" width="460" height="215" loading="lazy">
+            <div class="work-copy">
               <h3>Stray</h3>
-              <p class="game-studio">Annapurna/Inline Assembly</p>
-              <p class="game-role">Nintendo Switch 2 Port</p>
+              <p class="work-role">Nintendo Switch and Switch 2 porting</p>
+              <p class="work-studio">Annapurna / Inline Assembly</p>
             </div>
           </article>
-
-          <article class="game-card">
-            <div class="game-cover-wrap">
-              <img
-                src="images/covers/crimsonmoon.jpg"
-                alt="Crimson Moon cover art"
-                class="game-cover"
-                loading="lazy"
-              />
-            </div>
-            <div class="game-info">
+          <article class="work-card">
+            <img src="images/covers/crimsonmoon.jpg" alt="" width="460" height="215" loading="lazy">
+            <div class="work-copy">
               <h3>Crimson Moon</h3>
-              <p class="game-studio">Probably Monsters / Nequinox</p>
-              <p class="game-role">PS5 Porting</p>
+              <p class="work-role">PlayStation 5 porting</p>
+              <p class="work-studio">ProbablyMonsters / Nequinox</p>
             </div>
           </article>
-
-          <article class="game-card">
-            <div class="game-cover-wrap">
-              <img
-                src="https://cdn.akamai.steamstatic.com/steam/apps/1332010/header.jpg"
-                alt="Stray cover art"
-                class="game-cover"
-                loading="lazy"
-              />
-            </div>
-            <div class="game-info">
-              <h3>Stray</h3>
-              <p class="game-studio">Annapurna/Inline Assembly</p>
-              <p class="game-role">Nintendo Switch Port</p>
-            </div>
-          </article>
-
-          <article class="game-card">
-            <div class="game-cover-wrap">
-              <img
-                src="https://cdn.akamai.steamstatic.com/steam/apps/1867530/header.jpg"
-                alt="Solar Ash cover art"
-                class="game-cover"
-                loading="lazy"
-              />
-            </div>
-            <div class="game-info">
+          <article class="work-card">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/1867530/header.jpg" alt="" width="460" height="215" loading="lazy">
+            <div class="work-copy">
               <h3>Solar Ash</h3>
-              <p class="game-studio">Annapurna/Inline Assembly</p>
-              <p class="game-role">Xbox Family + Nintendo Switch Port</p>
+              <p class="work-role">Xbox and Nintendo Switch porting</p>
+              <p class="work-studio">Annapurna / Inline Assembly</p>
             </div>
           </article>
-
-          <article class="game-card">
-            <div class="game-cover-wrap">
-              <img
-                src="images/covers/grandtourgame.jpg"
-                alt="The Grand Tour Game cover art"
-                class="game-cover"
-                loading="lazy"
-              />
-            </div>
-            <div class="game-info">
+          <article class="work-card">
+            <img src="images/covers/grandtourgame.jpg" alt="" width="1000" height="1000" loading="lazy">
+            <div class="work-copy">
               <h3>The Grand Tour</h3>
-              <p class="game-studio">Amazon Studios / Studio 397</p>
-              <p class="game-role">Development &amp; Technical Work</p>
+              <p class="work-role">Game development and technical work</p>
+              <p class="work-studio">Amazon Studios / Studio 397</p>
             </div>
           </article>
-
-          <article class="game-card">
-            <div class="game-cover-wrap">
-              <img
-                src="images/covers/HTC-Vive-Pro-McLaren-Edition.jpg"
-                alt="rFactor 2 McLaren Edition VR cover art"
-                class="game-cover"
-                loading="lazy"
-              />
-            </div>
-            <div class="game-info">
+          <article class="work-card">
+            <img src="images/covers/HTC-Vive-Pro-McLaren-Edition.jpg" alt="" width="1920" height="1080" loading="lazy">
+            <div class="work-copy">
               <h3>rFactor 2 McLaren Edition VR</h3>
-              <p class="game-studio">HTC / Studio 397</p>
-              <p class="game-role">Development &amp; VR Integration</p>
+              <p class="work-role">Development and VR integration</p>
+              <p class="work-studio">HTC / Studio 397</p>
             </div>
           </article>
-
-          <article class="game-card">
-            <div class="game-cover-wrap">
-              <img
-                src="https://cdn.akamai.steamstatic.com/steam/apps/365960/header.jpg"
-                alt="rFactor 2 cover art"
-                class="game-cover"
-                loading="lazy"
-              />
-            </div>
-            <div class="game-info">
+          <article class="work-card">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/365960/header.jpg" alt="" width="460" height="215" loading="lazy">
+            <div class="work-copy">
               <h3>rFactor 2</h3>
-              <p class="game-studio">Studio 397</p>
-              <p class="game-role">Development &amp; Technical Work</p>
+              <p class="work-role">Game development and technical work</p>
+              <p class="work-studio">Studio 397</p>
             </div>
           </article>
-
-          <article class="game-card">
-            <div class="game-cover-wrap">
-              <img
-                src="https://cdn.akamai.steamstatic.com/steam/apps/327030/header.jpg"
-                alt="Worms W.M.D cover art"
-                class="game-cover"
-                loading="lazy"
-              />
-            </div>
-            <div class="game-info">
+          <article class="work-card">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/327030/header.jpg" alt="" width="460" height="215" loading="lazy">
+            <div class="work-copy">
               <h3>Worms W.M.D</h3>
-              <p class="game-studio">Team17</p>
-              <p class="game-role">Development &amp; Technical Work</p>
+              <p class="work-role">Game development and technical work</p>
+              <p class="work-studio">Team17</p>
             </div>
           </article>
-
-          <article class="game-card">
-            <div class="game-cover-wrap">
-              <img
-                src="https://cdn.akamai.steamstatic.com/steam/apps/244210/header.jpg"
-                alt="Assetto Corsa cover art"
-                class="game-cover"
-                loading="lazy"
-              />
-            </div>
-            <div class="game-info">
+          <article class="work-card">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/244210/header.jpg" alt="" width="460" height="215" loading="lazy">
+            <div class="work-copy">
               <h3>Assetto Corsa</h3>
-              <p class="game-studio">Kunos Simulazioni</p>
-              <p class="game-role">Development &amp; Technical Work</p>
+              <p class="work-role">Game development and technical work</p>
+              <p class="work-studio">Kunos Simulazioni</p>
             </div>
           </article>
-
-          <article class="game-card game-card--more">
-            <div class="game-cover-wrap game-cover-more">
-              <span>&#8230;</span>
-            </div>
-            <div class="game-info">
-              <h3>And more…</h3>
-              <p class="game-role">Get in contact if you have any questions!</p>
-            </div>
-          </article>
-
         </div>
       </div>
     </section>
 
-    <!-- ─── Tools / Fab Marketplace ─────────────────────────────────────── -->
-    <section id="tools">
-      <div class="section-inner">
-        <div class="section-label reveal">Tools &amp; Marketplace</div>
-        <h2 class="section-title reveal">Unreal Engine tools on Fab</h2>
-        <p class="section-intro reveal">
-          Reusable plugins and tools built for Unreal Engine, available on the
-          <a href="https://www.fab.com" target="_blank" rel="noopener noreferrer">Fab marketplace</a>.
-          Each product comes with documentation and dedicated support.
-        </p>
-
-        <div class="tools-grid">
-
-          <!-- ── Tool Card 1 ── -->
-          <article class="tool-card">
-            <div class="tool-media">
-              <a href="https://www.fab.com/listings/3bd8d3d4-fd5c-4970-b222-8270ad5e5432" target="_blank" rel="noopener noreferrer" aria-label="Open MHBP Fab listing">
-                <img
-                  src="./images/covers/MHBP_Preview.png"
-                  alt="MHBP: MetaHuman to Playable Blueprint converter preview"
-                  loading="lazy"
-                />
-              </a>
+    <section class="section studio" aria-label="Studio projects and tools">
+      <div class="wrap studio-grid">
+        <article class="studio-card studio-card--deslot" id="deslot">
+          <img class="studio-image" src="images/projects/deslot/title-landscape.png" alt="" width="1920" height="1080" loading="lazy">
+          <div class="studio-copy">
+            <p class="eyebrow">Original game</p>
+            <h2>DESLOT</h2>
+            <p>We’re developing DESLOT, a miniature racer built around momentum, precision and customisation.</p>
+            <a class="text-link" href="deslot/">Explore DESLOT</a>
+          </div>
+        </article>
+        <article class="studio-card" id="tools">
+          <img class="studio-image" src="images/covers/MHBP_Preview.png" alt="" width="1920" height="1080" loading="lazy">
+          <div class="studio-copy">
+            <p class="eyebrow">Unreal Engine tools</p>
+            <h2>MHBP</h2>
+            <p>Our MetaHuman to Playable Blueprint Converter helps turn MetaHumans into game-ready pawns in Unreal Engine.</p>
+            <div class="studio-links">
+              <a class="text-link" href="https://www.fab.com/listings/3bd8d3d4-fd5c-4970-b222-8270ad5e5432">View on Fab</a>
+              <a class="text-link" href="https://forums.unrealengine.com/t/superego-software-ltd-mhbp-metahuman-to-playable-blueprint-converter/2722313">Unreal Engine forum</a>
             </div>
-            <div class="tool-body">
-              <h3 class="tool-name">MHBP: MetaHuman to Playable Blueprint Converter</h3>
-              <p class="tool-desc">
-                Unreal Engine editor plugin that helps convert MetaHuman characters into playable Blueprints so they can be used quickly as game-ready pawns.
-              </p>
-              <ul class="tool-meta">
-                <li>
-                  <span class="meta-label">Support</span>
-                  <a href="mailto:contact@superegosoft.com">contact@superegosoft.com</a>
-                </li>
-                <li>
-                  <span class="meta-label">Forum</span>
-                  <a href="https://forums.unrealengine.com/t/superego-software-ltd-mhbp-metahuman-to-playable-blueprint-converter/2722313" target="_blank" rel="noopener noreferrer">Unreal thread ↗</a>
-                </li>
-                <li>
-                  <span class="meta-label">Marketplace</span>
-                  <a href="https://www.fab.com/listings/3bd8d3d4-fd5c-4970-b222-8270ad5e5432" target="_blank" rel="noopener noreferrer">Fab listing ↗</a>
-                </li>
-              </ul>
-            </div>
-          </article>
+          </div>
+        </article>
+      </div>
+    </section>
 
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div>
+          <p class="eyebrow">Contract enquiries</p>
+          <h2 id="contact-title">Let’s discuss your project</h2>
+          <p>Tell us about your game, target platforms and next milestone. We’ll discuss where we can help and what the work would involve.</p>
         </div>
+        <a class="button button--primary contact-email" href="mailto:contact@superegosoft.com">contact@superegosoft.com</a>
       </div>
     </section>
-
-    <!-- ─── Contact ─────────────────────────────────────────────────────── -->
-    <section id="contact">
-      <div class="section-inner contact-inner">
-        <div class="section-label reveal">Contact</div>
-        <h2 class="section-title reveal">Let's work together.</h2>
-        <p class="contact-text reveal">
-          Available for contract work, consulting, and collaboration. Whether you need a
-          specialist for a specific technical challenge or ongoing development support,
-          reach out and let's talk.
-        </p>
-        <a href="mailto:contact@superegosoft.com" class="contact-email">
-          contact@superegosoft.com
-        </a>
-      </div>
-    </section>
-
   </main>
 
-  <!-- ─── Footer ──────────────────────────────────────────────────────── -->
-  <footer id="site-footer">
-    <div class="footer-inner">
-      <span class="footer-logo">Superego Software LTD</span>
-      <nav class="footer-contact" aria-label="Contact and social media">
-        <a href="mailto:contact@superegosoft.com" aria-label="Email contact@superegosoft.com">
-          <svg class="footer-contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M3.75 5.75h16.5v12.5H3.75zM4.5 6.5l7.5 6 7.5-6" />
-          </svg>
-          <span>Email</span>
-        </a>
-        <a href="https://www.youtube.com/channel/UCuJZ5qr2TZJsgjZNwoKCmZA" target="_blank" rel="noopener noreferrer" aria-label="YouTube (opens in a new tab)">
-          <svg class="footer-contact-icon footer-contact-icon--fill" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M23.5 6.19a3 3 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3 3 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3 3 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5A3 3 0 0 0 23.5 17.81C24 15.93 24 12 24 12s0-3.93-.5-5.81ZM9.55 15.75v-7.5L15.82 12l-6.27 3.75Z" />
-          </svg>
-          <span>YouTube</span>
-        </a>
-        <a href="https://discord.gg/4vFZAHQY7" target="_blank" rel="noopener noreferrer" aria-label="Discord (opens in a new tab)">
-          <svg class="footer-contact-icon footer-contact-icon--fill" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.52.08.08 0 0 0-.08.04c-.21.38-.44.86-.61 1.25a18.3 18.3 0 0 0-5.48 0c-.17-.39-.41-.87-.62-1.25a.08.08 0 0 0-.08-.04 19.7 19.7 0 0 0-4.88 1.52.07.07 0 0 0-.04.03C.53 9.05-.32 13.58.1 18.06a.08.08 0 0 0 .03.05 24.2 24.2 0 0 0 6 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.22-1.99a.08.08 0 0 0-.04-.11 15.8 15.8 0 0 1-1.87-.89.08.08 0 0 1-.01-.13l.37-.29a.08.08 0 0 1 .08-.01c3.93 1.79 8.18 1.79 12.06 0a.08.08 0 0 1 .08.01l.37.29a.08.08 0 0 1 0 .13c-.6.34-1.22.64-1.87.89a.08.08 0 0 0-.04.11c.36.7.77 1.36 1.23 1.99a.08.08 0 0 0 .08.03 24.1 24.1 0 0 0 6-3.03.08.08 0 0 0 .03-.05c.5-5.18-.84-9.67-3.55-13.66a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.16-1.09-2.16-2.42s.96-2.42 2.16-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.33-.96 2.42-2.16 2.42Zm7.97 0c-1.18 0-2.15-1.09-2.15-2.42s.95-2.42 2.15-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.33-.95 2.42-2.16 2.42Z" />
-          </svg>
-          <span>Discord</span>
-        </a>
-        <a href="https://www.reddit.com/r/deslot/" target="_blank" rel="noopener noreferrer" aria-label="DESLOT Reddit community (opens in a new tab)">
-          <svg class="footer-contact-icon footer-contact-icon--fill" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0Zm6.564 14.56c.105.287.162.6.162.927 0 2.218-2.584 4.015-5.772 4.015s-5.772-1.797-5.772-4.015c0-.327.057-.64.162-.927a1.342 1.342 0 1 1 1.58-2.169c1.342-.963 3.182-1.588 5.23-1.672l.886-4.162a.311.311 0 0 1 .371-.241l2.937.625a1.063 1.063 0 1 1-.13.611l-2.626-.559-.814 3.825c2.077.07 3.948.695 5.307 1.67a1.342 1.342 0 1 1 1.579 2.172Zm-8.623.532a1.07 1.07 0 1 0 0-2.14 1.07 1.07 0 0 0 0 2.14Zm5.123 0a1.07 1.07 0 1 0 0-2.14 1.07 1.07 0 0 0 0 2.14Zm-5.01 1.555a.32.32 0 0 0-.462.438c.816.87 2.1.969 2.616.969.516 0 1.8-.099 2.616-.969a.32.32 0 1 0-.462-.438c-.515.55-1.416.766-2.154.766s-1.639-.216-2.154-.766Z" />
-          </svg>
-          <span>Reddit</span>
-        </a>
-        <a href="https://www.tiktok.com/@superegodev" target="_blank" rel="noopener noreferrer" aria-label="TikTok (opens in a new tab)">
-          <svg class="footer-contact-icon footer-contact-icon--fill" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.11 1.11 2.61 1.62 4.13 1.79v4.03c-1.42-.05-2.85-.35-4.14-.97-.56-.26-1.08-.59-1.59-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.87-.31-4.1-1.03-2.04-1.19-3.48-3.37-3.69-5.72-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.03-12.07Z" />
-          </svg>
-          <span>TikTok</span>
-        </a>
-        <a href="https://www.instagram.com/superegodev/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)">
-          <svg class="footer-contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <rect x="3.25" y="3.25" width="17.5" height="17.5" rx="5.25" />
-            <circle cx="12" cy="12" r="4.1" />
-            <circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none" />
-          </svg>
-          <span>Instagram</span>
-        </a>
-        <a href="https://x.com/superegodev" target="_blank" rel="noopener noreferrer" aria-label="X @superegodev (opens in a new tab)" title="X: @superegodev">
-          <svg class="footer-contact-icon footer-contact-icon--fill" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932Zm-1.29 19.491h2.039L6.486 3.24H4.298Z" />
-          </svg>
-          <span>X</span>
-        </a>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; Superego Software LTD</p>
+      <nav aria-label="Social media">
+        <a href="https://www.youtube.com/channel/UCuJZ5qr2TZJsgjZNwoKCmZA">YouTube</a>
+        <a href="https://discord.gg/4vFZAHQY7">Discord</a>
+        <a href="https://www.reddit.com/r/deslot/">Reddit</a>
+        <a href="https://www.tiktok.com/@superegodev">TikTok</a>
+        <a href="https://www.instagram.com/superegodev/">Instagram</a>
+        <a href="https://x.com/superegodev">X</a>
       </nav>
-      <p class="footer-copy">&copy; <span id="year"></span> Superego Software LTD. All rights reserved.</p>
     </div>
   </footer>
-
-  <script src="js/main.js?v=20261027-x-footer"></script>
 </body>
 </html>
