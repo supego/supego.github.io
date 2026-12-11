@@ -357,6 +357,21 @@ h3 { font-size: clamp(1.25rem, 1.75vw, 1.55rem); line-height: 1.2; letter-spacin
 .work-role { margin-block: .25rem; font-size: .92rem; line-height: 1.45; }
 .work-studio { color: var(--muted); font-size: .875rem; line-height: 1.45; }
 
+.work-card--contact {
+  display: grid;
+  place-content: center;
+  padding: 1rem;
+  background: var(--dark);
+  color: #fff;
+  font: 700 1.15rem/1.35 var(--display);
+  text-align: center;
+  text-underline-offset: .25em;
+}
+
+.work-card--contact:hover { text-decoration-thickness: 2px; }
+
+.work-card--contact:focus-visible { outline-color: var(--red); }
+
 .studio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .studio-image { aspect-ratio: 16 / 9; }
 
