@@ -942,14 +942,19 @@ img { display: block; max-width: 100%; }
 }
 
 .project-title-art {
-  width: min(100%, 1040px);
+  width: min(100%, 880px);
   height: auto;
-  max-height: none;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  object-position: center 43%;
   margin: 0 auto;
   filter: drop-shadow(0 28px 50px rgba(0, 0, 0, .48));
+}
+
+.project-tagline {
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 4vw, 3rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -.025em;
 }
 
 .project-overview {
@@ -983,7 +988,13 @@ img { display: block; max-width: 100%; }
   line-height: 1.9;
 }
 
-.project-wishlist { margin-top: 1.5rem; }
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1.25rem;
+  margin-top: 1.5rem;
+}
 
 .project-wishlist-link {
   display: inline-flex;
@@ -997,7 +1008,21 @@ img { display: block; max-width: 100%; }
 
 .project-wishlist-link:hover { color: var(--project-accent); }
 
+.project-press-kit-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .45rem .9rem;
+  border: 1px solid var(--project-accent);
+  border-radius: var(--radius);
+  color: var(--white);
+  font-weight: 600;
+}
+
+.project-press-kit-link:hover { background: #351010; }
+
 .project-wishlist-link:focus-visible,
+.project-press-kit-link:focus-visible,
 .project-fact--steam:focus-visible {
   outline: 2px solid var(--project-accent);
   outline-offset: 4px;
