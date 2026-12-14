@@ -890,9 +890,6 @@ img { display: block; max-width: 100%; }
 
 .project-detail-hero {
   position: relative;
-  min-height: min(760px, calc(100svh - var(--nav-h)));
-  display: flex;
-  align-items: center;
   overflow: hidden;
   border-bottom: 1px solid #251717;
   background:
@@ -917,7 +914,7 @@ img { display: block; max-width: 100%; }
   z-index: 1;
   width: min(1180px, 100%);
   margin: 0 auto;
-  padding: clamp(2rem, 5vh, 3.5rem) 2rem;
+  padding: clamp(1.125rem, 3.5vw, 3rem) 2rem clamp(.5rem, 2.5vw, 2.25rem);
   text-align: center;
 }
 
@@ -958,7 +955,7 @@ img { display: block; max-width: 100%; }
 }
 
 .project-overview {
-  padding: clamp(4.5rem, 9vw, 8rem) 0;
+  padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(2rem, 4vw, 3.5rem);
 }
 
 .project-overview-grid {
@@ -1282,15 +1279,6 @@ img { display: block; max-width: 100%; }
   .current-project-visual { min-height: 0; aspect-ratio: 16 / 10; }
   .current-project-visual::after {
     background: linear-gradient(180deg, transparent 66%, rgba(5, 5, 5, .82));
-  }
-
-  .project-detail-hero {
-    min-height: 0;
-    align-items: flex-start;
-  }
-
-  .project-detail-hero-inner {
-    padding-block: clamp(1.5rem, 6vw, 2.5rem) clamp(.75rem, 3vw, 1.5rem);
   }
 
   .project-overview-grid { grid-template-columns: 1fr; }

@@ -1,6 +1,6 @@
 /* DESLOT screenshots: use the project's existing type, colors and spacing. */
 .project-screenshots {
-  padding: clamp(4.5rem, 8vw, 7rem) 0;
+  padding-block: clamp(2rem, 4vw, 3.5rem) clamp(4.5rem, 8vw, 7rem);
   scroll-margin-top: calc(var(--nav-h) + 1.5rem);
   border-top: 1px solid #201515;
   background: radial-gradient(ellipse at 50% 35%, rgba(242, 13, 13, .065), transparent 65%), #050505;
